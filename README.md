@@ -1,10 +1,10 @@
-\# Cross-Validation and Hyperparameter Tuning
+\# Breast Cancer Prediction Using Machine Learning Pipeline
 
 
 
 \## Project Overview
 
-This project focuses on improving a Breast Cancer Prediction model using cross-validation and hyperparameter tuning with KNN.
+This project implements a machine learning pipeline to predict whether a breast cancer case is malignant or benign using the K-Nearest Neighbors (KNN) algorithm.
 
 
 
@@ -28,8 +28,6 @@ This project focuses on improving a Breast Cancer Prediction model using cross-v
 
 \- Pandas
 
-\- Matplotlib
-
 \- Scikit-learn
 
 \- Joblib
@@ -38,15 +36,11 @@ This project focuses on improving a Breast Cancer Prediction model using cross-v
 
 
 
-\## Techniques Used
+\## Pipeline Components
 
-1\. K-Nearest Neighbors (KNN)
+1\. StandardScaler – Standardizes the input features.
 
-2\. Five-fold Cross-validation
-
-3\. GridSearchCV
-
-4\. Hyperparameter Tuning
+2\. KNeighborsClassifier – Predicts the breast cancer class.
 
 
 
@@ -54,27 +48,29 @@ This project focuses on improving a Breast Cancer Prediction model using cross-v
 
 1\. Loaded the dataset.
 
-2\. Split the dataset into training and testing sets.
+2\. Split data into training and testing sets.
 
-3\. Created a baseline KNN model.
+3\. Created a Scikit-learn Pipeline.
 
-4\. Applied five-fold cross-validation.
+4\. Trained the pipeline.
 
-5\. Defined hyperparameter values.
+5\. Evaluated model accuracy.
 
-6\. Applied GridSearchCV.
+6\. Generated predictions.
 
-7\. Identified the best parameters.
+7\. Saved the trained pipeline using Joblib.
 
-8\. Compared baseline and tuned model accuracy.
+8\. Loaded the saved model and tested it.
 
-9\. Visualized model performance.
 
-10\. Saved the best model using Joblib.
+
+\## Model Saving
+
+The trained pipeline is saved as `breast\_cancer\_pipeline.pkl` using Joblib.
 
 
 
 \## Conclusion
 
-Cross-validation and hyperparameter tuning were successfully implemented to evaluate and optimize the KNN model. The baseline and tuned models were compared to understand the effect of hyperparameter optimization.
+A complete machine learning pipeline was successfully developed, trained, evaluated and saved for future predictions.
 
